@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="zh-CN"><head>
+<html lang="zh-CN">
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>codex 安装教程</title>
@@ -25,6 +26,16 @@
       top: calc(125 / 24786 * 100%);
       right: 0;
       height: calc(65 / 24786 * 100%);
+      background: #fff;
+      pointer-events: none;
+    }
+    .erase-wrap {
+      position: absolute;
+      z-index: 1;
+      left: calc(110 / 1272 * 100%);
+      top: calc(175 / 24786 * 100%);
+      right: 0;
+      height: calc(40 / 24786 * 100%);
       background: #fff;
       pointer-events: none;
     }
@@ -81,6 +92,7 @@
     <div class="clip" style="--h:66; --offset:0;"><img src="assets/hd-webp/note-slice-25.webp" alt="教程结尾"></div>
 
     <span class="erase" aria-hidden="true"></span>
+    <span class="erase-wrap" aria-hidden="true"></span>
     <span class="title-rule" aria-hidden="true"></span>
 
     <a class="hotspot" style="--x:132; --y:937; --w:365; --h:28;" href="https://openai.com/zh-Hans-CN/codex/" target="_blank" rel="noopener noreferrer" aria-label="打开 OpenAI Codex 官网"></a>
@@ -88,6 +100,5 @@
     <a class="hotspot" style="--x:132; --y:7092; --w:190; --h:28;" href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer" aria-label="打开 ChatGPT Codex"></a>
     <a class="hotspot" style="--x:132; --y:15399; --w:560; --h:30;" href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener noreferrer" aria-label="打开 Clash Verge Rev Releases"></a>
   </main>
-
-
-</body><div id="codex-agent-overlay-root" data-codex-agent-overlay-root="true"></div></html>
+</body>
+</html>
